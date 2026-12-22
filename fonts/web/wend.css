@@ -1,0 +1,38 @@
+/* Wend and Wend Tail: variable fonts, weights 100 to 900, upright and italic. */
+
+@font-face {
+  font-family: "Wend";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("WendVariable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Wend";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("WendVariable-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Wend Tail";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("WendTailVariable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Wend Tail";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("WendTailVariable-Italic.woff2") format("woff2");
+}
+
+/* The u-shaped y is an OpenType feature. Add this class to switch it on. */
+.wend-round-y {
+  font-feature-settings: "cv15";
+}

@@ -1,0 +1,23 @@
+.DS_Store
+.venv/
+.checks/
+__pycache__/
+shots/
+dist/Wend-1.0/
+site/
+Wend.html
+Wend-Tail.html
+Wend-tester.html
+
+# Local build and verification scripts
+build.py
+changed.py
+changed.json
+check_sheets.py
+check_tester.py
+names.py
+package.py
+sheet.py
+shoot.py
+tester.html.in
+viewer.html.in
